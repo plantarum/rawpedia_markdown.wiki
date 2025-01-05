@@ -38,7 +38,7 @@ if you prefer a generally more polished experience.
 
 ## Start RawTherapee
 
-![](../../blob/master/images/Rt_setm_fb.jpg
+![](images/Rt_setm_fb.jpg
 "Rt_setm_fb.png") The first time you start RawTherapee, you will see the
 [File Browser tab](The_File_Browser_Tab "wikilink"), and it might be empty.
 You need to point RawTherapee to where your raw photos are stored. Use the
