@@ -1,0 +1,10 @@
+* Exporting
+
+#+begin_src bash
+  for file in *.md
+  do
+      outfile=export/${file%md}html
+      pandoc -f markdown -t html "$file" -o ${outfile}
+  done
+#+end_src
+
