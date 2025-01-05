@@ -6,7 +6,7 @@ saturation, which is usually visually pleasing.
 **Default:**
 
 <figure>
-<img src="AGrigio-softlight-off.jpeg" title="AGrigio-softlight-off.jpeg"
+<img src="images/AGrigio-softlight-off.jpeg" title="AGrigio-softlight-off.jpeg"
 width="400" />
 <figcaption>AGrigio-softlight-off.jpeg</figcaption>
 </figure>
@@ -14,7 +14,7 @@ width="400" />
 **With Soft Light enabled:**
 
 <figure>
-<img src="AGriggio-softlight-on.jpeg" title="AGriggio-softlight-on.jpeg"
+<img src="images/AGriggio-softlight-on.jpeg" title="AGriggio-softlight-on.jpeg"
 width="400" />
 <figcaption>AGriggio-softlight-on.jpeg</figcaption>
 </figure>

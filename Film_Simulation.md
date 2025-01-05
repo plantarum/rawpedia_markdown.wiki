@@ -1,4 +1,4 @@
-<img src="Rt_haldclut_london.jpg" title="Rt_haldclut_london.jpg"
+<img src="images/Rt_haldclut_london.jpg" title="Rt_haldclut_london.jpg"
 width="900" alt="Rt_haldclut_london.jpg" /> The *Film Simulation* tool
 allows you to match the colors of your photo to a chosen reference with
 a single click.

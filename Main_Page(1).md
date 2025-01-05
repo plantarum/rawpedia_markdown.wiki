@@ -16,7 +16,7 @@ raw shooting and everything raw</span>
 </thead>
 <tbody>
 <tr class="odd">
-<td><p><img src="Flag_of_France.svg" title="Flag_of_France.svg"
+<td><p><img src="images/Flag_of_France.svg" title="Flag_of_France.svg"
 width="90" height="60" alt="Flag_of_France.svg" /><br />
 <a href="Main_Page/fr" title="wikilink">Français</a></p></td>
 </tr>
@@ -31,7 +31,7 @@ width="90" height="60" alt="Flag_of_France.svg" /><br />
 </thead>
 <tbody>
 <tr class="odd">
-<td><p><img src="P_literature.gif" title="P_literature.gif" width="60"
+<td><p><img src="images/P_literature.gif" title="P_literature.gif" width="60"
 height="60" alt="P_literature.gif" /><br />
 <a href="RawPedia:Books/RawPedia_Book"
 title="wikilink">English</a></p></td>

@@ -142,12 +142,12 @@ highlight indication icon
 the image window. Overexposed areas will show up in black.
 
 <figure>
-<img src="Hra_0.jpg" title="Hra_0.jpg" />
+<img src="images/Hra_0.jpg" title="Hra_0.jpg" />
 <figcaption>Hra_0.jpg</figcaption>
 </figure>
 
 <figure>
-<img src="Hra_0_chi.jpg" title="Hra_0_chi.jpg" />
+<img src="images/Hra_0_chi.jpg" title="Hra_0_chi.jpg" />
 <figcaption>Hra_0_chi.jpg</figcaption>
 </figure>
 

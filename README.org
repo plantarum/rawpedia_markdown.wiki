@@ -1,5 +1,7 @@
 * Exporting
 
+If you want to make a static html site out of the source md:
+
 #+begin_src bash
   for file in *.md
   do
@@ -8,3 +10,33 @@
   done
 #+end_src
 
+* updating image links
+
+** <img> tags
+
+Will this work?
+
+#+begin_src bash
+  for file in *md
+  do
+      sed -i 's|<img src="|<img src="images/|g' "${file}"
+  done
+#+end_src
+
+
+** Bad idea
+Oops. The following is wrong. The `!()[file.png]` was only used on the
+getting started page! So this isn't useful at all.
+
+All images from the dump are now in `images/`. All the links in the
+documents have spaces replaced by underscores. I changed the image
+filenames to reflect this. It looks like many of the image links in the md
+source are of the format `!()[file.png]`. A simple sed command can fix
+those:
+
+#+begin_src bash
+  for file in *md
+  do
+      sed -i 's/!()\[/!()\[images\//g' "${file}"
+  done
+#+end_src

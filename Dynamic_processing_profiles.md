@@ -25,7 +25,7 @@ window.
 A screenshot is shown below.
 
 <figure>
-<img src="dynamic-profile-rules-screenshot.png"
+<img src="images/dynamic-profile-rules-screenshot.png"
 title="File:dynamic-profile-rules-screenshot.png" />
 <figcaption><a
 href="File:dynamic-profile-rules-screenshot.png">File:dynamic-profile-rules-screenshot.png</a></figcaption>

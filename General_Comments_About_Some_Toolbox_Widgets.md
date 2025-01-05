@@ -220,7 +220,7 @@ isn’t your first language, don’t worry – after a little playing with
 them, everyone seems to quickly develop an intuitive understanding.
 
 <figure>
-<img src="Tone_Curve.png" title="Tone_Curve.png" />
+<img src="images/Tone_Curve.png" title="Tone_Curve.png" />
 <figcaption>Tone_Curve.png</figcaption>
 </figure>
 

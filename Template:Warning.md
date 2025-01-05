@@ -5,7 +5,7 @@
 <tr>
 <td nowrap="nowrap" valign="top">
 
-}}<span style="position: relative; top: -2px;"><img src="OOjs_UI_icon_notice-destructive.svg"
+}}<span style="position: relative; top: -2px;"><img src="images/OOjs_UI_icon_notice-destructive.svg"
 title="OOjs_UI_icon_notice-destructive.svg" width="18"
 alt="OOjs_UI_icon_notice-destructive.svg" /></span> **<translate>
 Warning:</translate>** {{#if: }}}\|
