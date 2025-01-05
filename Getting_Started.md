@@ -57,7 +57,7 @@ explains why.
 Editing is done in the [Image Editor](The_Image_Editor_Tab "wikilink")
 tab. This is where you work with RawTherapee to create stunning works of
 art - or perhaps just apply first aid to your snapshots.
-![](Rt_setm_editor.png "Rt_setm_editor.png") Take a moment to look
+![](images/Rt_setm_editor.png "Rt_setm_editor.png") Take a moment to look
 around this main Editor tab. Notice that there are tabs within this
 tab - on the right of screen towards the top - these tabs and the
 controls under them are the Toolbox. Initially, you probably have the
