@@ -109,7 +109,8 @@ will help you protect your images:
     right-clicking on it. RawTherapee will start with the white balance
     used by your camera. Most white balance adjustments involve moving
     the Temperature and Tint sliders, or using the
-    ![<File:Gtk-color-picker.png>](images/Gtk-color-picker.png "File:Gtk-color-picker.png")
+    ![<File:Gtk-color-picker.png>](images/Gtk-color-picker-small.png
+    "File:Gtk-color-picker.png") 
     Spot White-Balance Picker on a colorless (neutral gray) patch.
     Adjust to taste.
 2.  Next, fix the exposure by going to the
@@ -156,7 +157,7 @@ will help you protect your images:
       saved image, not to the preview.
 5.  You're all set, let's [save](Saving "wikilink") it straight away.
     Click the
-    ![<File:Gtk-save-large.png>](images/Gtk-save-large.png "File:Gtk-save-large.png")
+    ![<File:Gtk-save-large.png>](images/Gtk-save-large-dark.png "File:Gtk-save-large.png")
     Save Current Image button, or use the keyboard shortcut Ctrl+s. Save
     it as a JPG file, quality at "92", subsampling at "balanced". These
     are good all-round settings. Choose a folder where you want it saved
@@ -232,7 +233,7 @@ this reason we suggest you stick to this general order of operations:
     Adjustments](Lab_Adjustments "wikilink") tool and then the rest of
     the tools in the Exposure tab.
 7.  Then use the [Wavelet](Wavelet "wikilink") tool in the
-    ![<File:wavelet.png>](images/wavelet.png "File:wavelet.png") Wavelet tab.
+    ![<File:wavelet.png>](images/Wavelet.png "File:wavelet.png") Wavelet tab.
 8.  Then use the tools in the
     ![<File:Colour.png>](images/Colour.png "File:Colour.png") Color tab. The
     [Color Toning](Color_Toning "wikilink") tool specifically is very
@@ -255,4 +256,4 @@ this reason we suggest you stick to this general order of operations:
     process many photos.
 
 You can edit metadata in the
-![<File:Meta.png>](images/Meta.png "File:Meta.png") Meta tab at any time.
+![<File:Metadata.png>](images/Metadata.png "File:Meta.png") Meta tab at any time.
