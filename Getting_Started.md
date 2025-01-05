@@ -38,7 +38,7 @@ if you prefer a generally more polished experience.
 
 ## Start RawTherapee
 
-![](https://github.com/plantarum/rawpedia_markdown/blob/main/images/images/Rt_setm_fb.png
+![](https://github.com/plantarum/rawpedia_markdown/blob/main/images/Rt_setm_fb.png
 "Rt_setm_fb.png") The first time you start RawTherapee, you will see the
 [File Browser tab](The_File_Browser_Tab "wikilink"), and it might be empty.
 You need to point RawTherapee to where your raw photos are stored. Use the
