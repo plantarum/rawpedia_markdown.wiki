@@ -104,23 +104,23 @@ will help you protect your images:
 ### Basics
 
 1.  Start off by clicking on the
-    ![<File:Colour.png>](Colour.png "File:Colour.png") Color tab and
+    ![<File:Colour.png>](images/Colour.png "File:Colour.png") Color tab and
     expanding the [White Balance](White_Balance "wikilink") tool by
     right-clicking on it. RawTherapee will start with the white balance
     used by your camera. Most white balance adjustments involve moving
     the Temperature and Tint sliders, or using the
-    ![<File:Gtk-color-picker.png>](Gtk-color-picker.png "File:Gtk-color-picker.png")
+    ![<File:Gtk-color-picker.png>](images/Gtk-color-picker.png "File:Gtk-color-picker.png")
     Spot White-Balance Picker on a colorless (neutral gray) patch.
     Adjust to taste.
 2.  Next, fix the exposure by going to the
-    ![<File:Exposure.png>](Exposure.png "File:Exposure.png") Exposure
+    ![<File:Exposure.png>](images/Exposure.png "File:Exposure.png") Exposure
     tab, expanding the [Exposure](Exposure "wikilink") tool and
     adjusting it to taste. For now, just use the Exposure Compensation
     and Saturation sliders.
 3.  If your image is noisy, switch to the
-    ![<File:Detail.png>](Detail.png "File:Detail.png") Detail tab, zoom
+    ![<File:Detail.png>](images/Detail.png "File:Detail.png") Detail tab, zoom
     to 100% either using the
-    ![<File:Gtk-zoom-100.png>](Gtk-zoom-100.png "File:Gtk-zoom-100.png")
+    ![<File:Gtk-zoom-100.png>](images/Gtk-zoom-100.png "File:Gtk-zoom-100.png")
     button or using the "z" keyboard shortcut key, because the effects
     of the tools in this tab are only visible in the zoomed-to-100%
     preview (and of course in the saved image), and enable the [Noise
@@ -129,21 +129,21 @@ will help you protect your images:
     leaving your image with a nice and grainy film-like look. As a
     general rule, when using noise reduction don't use sharpening. Zoom
     back out to see the whole image either using the
-    ![<File:Gtk-zoom-fit.png>](Gtk-zoom-fit.png "File:Gtk-zoom-fit.png")
+    ![<File:Gtk-zoom-fit.png>](images/Gtk-zoom-fit.png "File:Gtk-zoom-fit.png")
     button or using the "f" keyboard shortcut key.
 4.  Now you decided you want to fix the
     [geometry](Lens/Geometry "wikilink") and composition of your photo.
     - First make the horizon level, or correct the things which should
       be vertical such as street lamps or building edges. To easily do
       this, press the "s" key on your keyboard (the same as clicking the
-      ![<File:Straighten.png>](Straighten.png "File:Straighten.png")
+      ![<File:Straighten.png>](images/Straighten.png "File:Straighten.png")
       button), and click-and-drag a line along the horizon or along the
       edge of a building over the preview. Your image will rotate
       accordingly and you will automatically be taken into the
-      ![<File:Transform.png>](Transform.png "File:Transform.png")
+      ![<File:Transform.png>](images/Transform.png "File:Transform.png")
       Transform tab.
     - To crop the photo, press the "c" shortcut key on your keyboard (or
-      use the ![<File:Crop.png>](Crop.png "File:Crop.png") button) and
+      use the ![<File:Crop.png>](images/Crop.png "File:Crop.png") button) and
       click-and-drag a crop over the preview; you will notice that the
       [Crop](Crop "wikilink") tool becomes automatically enabled. There
       is no need to "apply" a crop - it takes effect the moment you draw
@@ -156,7 +156,7 @@ will help you protect your images:
       saved image, not to the preview.
 5.  You're all set, let's [save](Saving "wikilink") it straight away.
     Click the
-    ![<File:Gtk-save-large.png>](Gtk-save-large.png "File:Gtk-save-large.png")
+    ![<File:Gtk-save-large.png>](images/Gtk-save-large.png "File:Gtk-save-large.png")
     Save Current Image button, or use the keyboard shortcut Ctrl+s. Save
     it as a JPG file, quality at "92", subsampling at "balanced". These
     are good all-round settings. Choose a folder where you want it saved
@@ -232,16 +232,16 @@ this reason we suggest you stick to this general order of operations:
     Adjustments](Lab_Adjustments "wikilink") tool and then the rest of
     the tools in the Exposure tab.
 7.  Then use the [Wavelet](Wavelet "wikilink") tool in the
-    ![<File:wavelet.png>](wavelet.png "File:wavelet.png") Wavelet tab.
+    ![<File:wavelet.png>](images/wavelet.png "File:wavelet.png") Wavelet tab.
 8.  Then use the tools in the
-    ![<File:Colour.png>](Colour.png "File:Colour.png") Color tab. The
+    ![<File:Colour.png>](images/Colour.png "File:Colour.png") Color tab. The
     [Color Toning](Color_Toning "wikilink") tool specifically is very
     sensitive to exposure changes, so leave it for last.
 9.  Then zoom to 100% and use the tools in the
-    ![<File:Detail.png>](Detail.png "File:Detail.png") Detail tab.
+    ![<File:Detail.png>](images/Detail.png "File:Detail.png") Detail tab.
     Generally, don't sharpen if you're using noise reduction.
 10. Finally, zoom out again and use the tools in the
-    ![<File:Transform.png>](Transform.png "File:Transform.png")
+    ![<File:Transform.png>](images/Transform.png "File:Transform.png")
     Transform tab. The reason you left these for last is that they may
     make the preview image appear blurry, because in order for the
     preview to be responsive, RawTherapee uses that very preview image
@@ -255,4 +255,4 @@ this reason we suggest you stick to this general order of operations:
     process many photos.
 
 You can edit metadata in the
-![<File:Meta.png>](Meta.png "File:Meta.png") Meta tab at any time.
+![<File:Meta.png>](images/Meta.png "File:Meta.png") Meta tab at any time.
